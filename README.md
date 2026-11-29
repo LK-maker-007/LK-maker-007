@@ -8,11 +8,11 @@ $ gh pr list --author LK-maker-007 --state merged --json repository
 
 huggingface/sentence-transformers   6   semantic search, ONNX export, hard-negative mining
 huggingface/peft                    4   DoRA merge and unmerge, adapter injection
-embeddings-benchmark/mteb           5   first Mauritian Creole task, model entries
+embeddings-benchmark/mteb           6   first Mauritian Creole task, model entries
 embeddings-benchmark/results        3   published evaluation results
 deepset-ai/haystack                 1   typing.Literal serialisation
                                    --
-                                   19   merged, every diff and review thread public
+                                   20   merged, every diff and review thread public
 ```
 
 Six of the fixes are the same bug class, which is the one I keep finding: **something fails
@@ -37,10 +37,10 @@ $ hf api models/Singaraj --jq '.[] | "\(.id)  \(.downloadsAllTime)"'
 
 Singaraj/morisien-embed            631   first embedding model for Mauritian Creole
 Singaraj/morisien-embed-v1.5       513   0.928 mean F1, MTEB task I also authored
-Singaraj/sante-embed               335   rank 10 of 419, MTEB(Medical, v1)
-Singaraj/MorisienMTBitextMining    208   benchmark task, MIT
+Singaraj/sante-embed               336   rank 10 of 419, MTEB(Medical, v1)
+Singaraj/MorisienMTBitextMining    209   benchmark task, MIT
                                  -----
-                                 1,687   all-time downloads across models and benchmark
+                                 1,689   all-time downloads across models and benchmark
 ```
 
 **sante-embed** is 1.5B, rank 10 of 419 on MTEB(Medical, v1). It is one of the
