@@ -35,12 +35,12 @@ semantic_search_qdrant(query_embeddings=one_query)
 ```console
 $ hf api models/Singaraj --jq '.[] | "\(.id)  \(.downloadsAllTime)"'
 
-Singaraj/morisien-embed            631   first embedding model for Mauritian Creole
+Singaraj/morisien-embed            635   first embedding model for Mauritian Creole
 Singaraj/morisien-embed-v1.5       513   0.928 mean F1, MTEB task I also authored
-Singaraj/sante-embed               336   rank 10 of 419, MTEB(Medical, v1)
-Singaraj/MorisienMTBitextMining    209   benchmark task, MIT
+Singaraj/sante-embed               338   rank 10 of 419, MTEB(Medical, v1)
+Singaraj/MorisienMTBitextMining    210   benchmark task, MIT
                                  -----
-                                 1,689   all-time downloads across models and benchmark
+                                 1,696   all-time downloads across models and benchmark
 ```
 
 **sante-embed** is 1.5B, rank 10 of 419 on MTEB(Medical, v1). It is one of the
