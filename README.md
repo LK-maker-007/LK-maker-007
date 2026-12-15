@@ -8,11 +8,11 @@ $ gh pr list --author LK-maker-007 --state merged --json repository
 
 huggingface/sentence-transformers   6   semantic search, ONNX export, hard-negative mining
 huggingface/peft                    4   DoRA merge and unmerge, adapter injection
-embeddings-benchmark/mteb           6   first Mauritian Creole task, model entries
-embeddings-benchmark/results        3   published evaluation results
+embeddings-benchmark/mteb           7   first Mauritian Creole task, model entries
+embeddings-benchmark/results        4   published evaluation results
 deepset-ai/haystack                 1   typing.Literal serialisation
                                    --
-                                   20   merged, every diff and review thread public
+                                   22   merged, every diff and review thread public
 ```
 
 Six of the fixes are the same bug class, which is the one I keep finding: **something fails
@@ -35,16 +35,17 @@ semantic_search_qdrant(query_embeddings=one_query)
 ```console
 $ hf api models/Singaraj --jq '.[] | "\(.id)  \(.downloadsAllTime)"'
 
-Singaraj/morisien-embed            639   first embedding model for Mauritian Creole
-Singaraj/morisien-embed-v1.5       528   0.928 mean F1, MTEB task I also authored
-Singaraj/sante-embed               359   rank 10 of 419, MTEB(Medical, v1)
-Singaraj/MorisienMTBitextMining    228   benchmark task, MIT
+Singaraj/morisien-embed            644   first embedding model for Mauritian Creole
+Singaraj/morisien-embed-v1.5       532   0.928 mean F1, MTEB task I also authored
+Singaraj/sante-embed-v2             53   rank 1 of 419, MTEB(Medical, v1)
+Singaraj/sante-embed               362   v1 medical embedding model
+Singaraj/MorisienMTBitextMining    230   benchmark task, MIT
                                  -----
-                                 1,754   all-time downloads across models and benchmark
+                                 1,821   all-time downloads across models and benchmark
 ```
 
-**sante-embed** is 1.5B, rank 10 of 419 on MTEB(Medical, v1). It is one of the
-176 models that submitted all 12 tasks, and is rank 11 among them.
+**sante-embed-v2** is rank 1 of 419 by Borda count on MTEB(Medical, v1) with a
+mean task score of 69.82, trained with LoRA on a single L40S GPU.
 
 **morisien-embed** is the first text embedding model for Mauritian Creole, and
 `MorisienMTBitextMining` is the language's first task in MTEB. Auditing the obvious evaluation

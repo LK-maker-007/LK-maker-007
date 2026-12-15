@@ -32,8 +32,8 @@ $ hf api models/Singaraj --jq '.[] | "\(.id)  \(.downloadsAllTime)"'
 {{MODELS}}
 ```
 
-**sante-embed** is 1.5B, rank {{RANK}} of {{FIELD}} on MTEB(Medical, v1). It is one of the
-{{COMPLETE_FIELD}} models that submitted all {{TASKS}} tasks, and is rank {{COMPLETE_RANK}} among them.
+**sante-embed-v2** is rank {{RANK}} of {{FIELD}} by Borda count on MTEB(Medical, v1) with a
+mean task score of 69.82, trained with LoRA on a single L40S GPU.
 
 **morisien-embed** is the first text embedding model for Mauritian Creole, and
 `MorisienMTBitextMining` is the language's first task in MTEB. Auditing the obvious evaluation

@@ -19,7 +19,8 @@ REPOS = [
 MODELS = [
     ("Singaraj/morisien-embed", "model", "first embedding model for Mauritian Creole"),
     ("Singaraj/morisien-embed-v1.5", "model", "0.928 mean F1, MTEB task I also authored"),
-    ("Singaraj/sante-embed", "model", "rank {rank} of {field}, MTEB(Medical, v1)"),
+    ("Singaraj/sante-embed-v2", "model", "rank {rank} of {field}, MTEB(Medical, v1)"),
+    ("Singaraj/sante-embed", "model", "v1 medical embedding model"),
     ("Singaraj/MorisienMTBitextMining", "dataset", "benchmark task, MIT"),
 ]
 
@@ -82,7 +83,7 @@ def svg(dark: bool, prs: int, rank: dict) -> str:
   <text font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14.5">
     <tspan x="26" y="68" fill="{prompt}">$</tspan><tspan fill="{body}"> whoami</tspan>
     <tspan x="26" y="92" fill="url(#fade)" font-size="22" font-weight="700">Singaraj B</tspan>
-    <tspan x="26" y="114" fill="{sub}">machine learning practitioner · retrieval, embeddings, adapter training</tspan>
+    <tspan x="26" y="114" fill="{sub}">MLE · retrieval, embeddings, adapter training</tspan>
 
     <tspan x="26" y="150" fill="{prompt}">$</tspan><tspan fill="{body}"> gh pr list --author {USER} --state merged | wc -l</tspan>
     <tspan x="26" y="172" fill="{num}">{prs}</tspan><tspan fill="{dim}">  across peft, sentence-transformers, mteb, haystack</tspan>

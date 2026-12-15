@@ -9,7 +9,7 @@ import polars as pl
 from huggingface_hub import hf_hub_download
 from mteb.benchmarks._create_table import _borda_rank_from_long
 
-MODEL = "Singaraj/sante-embed"
+MODEL = "Singaraj/sante-embed-v2"
 BENCHMARK = "MTEB(Medical, v1)"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
