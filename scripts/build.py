@@ -21,7 +21,6 @@ MODELS = [
     ("Singaraj/morisien-embed-v1.5", "model", "0.928 mean F1, MTEB task I also authored"),
     ("Singaraj/sante-embed-v2", "model", "rank {rank} of {field}, MTEB(Medical, v1)"),
     ("Singaraj/sante-embed", "model", "v1 medical embedding model"),
-    ("Singaraj/lk-47-nnue", "model", "~3393 CCRL, Rust + NNUE chess engine"),
     ("Singaraj/MorisienMTBitextMining", "dataset", "benchmark task, MIT"),
 ]
 

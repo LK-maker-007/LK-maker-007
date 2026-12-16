@@ -39,7 +39,6 @@ Singaraj/morisien-embed            646   first embedding model for Mauritian Cre
 Singaraj/morisien-embed-v1.5       535   0.928 mean F1, MTEB task I also authored
 Singaraj/sante-embed-v2             64   rank 1 of 419, MTEB(Medical, v1)
 Singaraj/sante-embed               365   v1 medical embedding model
-Singaraj/lk-47-nnue                  0   ~3393 CCRL, Rust + NNUE chess engine
 Singaraj/MorisienMTBitextMining    231   benchmark task, MIT
                                  -----
                                  1,841   all-time downloads across models and benchmark
