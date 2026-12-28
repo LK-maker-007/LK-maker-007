@@ -35,16 +35,16 @@ semantic_search_qdrant(query_embeddings=one_query)
 ```console
 $ hf api models/Singaraj --jq '.[] | "\(.id)  \(.downloadsAllTime)"'
 
-Singaraj/morisien-embed            662   first embedding model for Mauritian Creole
-Singaraj/morisien-embed-v1.5       547   0.928 mean F1, MTEB task I also authored
-Singaraj/sante-embed-v2             76   rank 1 of 438, MTEB(Medical, v1)
-Singaraj/sante-embed               398   v1 medical embedding model
-Singaraj/MorisienMTBitextMining    247   benchmark task, MIT
+Singaraj/morisien-embed            665   first embedding model for Mauritian Creole
+Singaraj/morisien-embed-v1.5       550   0.928 mean F1, MTEB task I also authored
+Singaraj/sante-embed-v2             78   rank 1 of 441, MTEB(Medical, v1)
+Singaraj/sante-embed               404   v1 medical embedding model
+Singaraj/MorisienMTBitextMining    255   benchmark task, MIT
                                  -----
-                                 1,930   all-time downloads across models and benchmark
+                                 1,952   all-time downloads across models and benchmark
 ```
 
-**sante-embed-v2** is rank 1 of 438 by Borda count on MTEB(Medical, v1) with a
+**sante-embed-v2** is rank 1 of 441 by Borda count on MTEB(Medical, v1) with a
 mean task score of 69.82, trained with LoRA on a single L40S GPU.
 
 **morisien-embed** is the first text embedding model for Mauritian Creole, and
