@@ -37,11 +37,11 @@ $ hf api models/Singaraj --jq '.[] | "\(.id)  \(.downloadsAllTime)"'
 
 Singaraj/morisien-embed            671   first embedding model for Mauritian Creole
 Singaraj/morisien-embed-v1.5       555   0.928 mean F1, MTEB task I also authored
-Singaraj/sante-embed-v2             87   rank 1 of 441, MTEB(Medical, v1)
+Singaraj/sante-embed-v2             88   rank 1 of 441, MTEB(Medical, v1)
 Singaraj/sante-embed               413   v1 medical embedding model
-Singaraj/MorisienMTBitextMining    264   benchmark task, MIT
+Singaraj/MorisienMTBitextMining    267   benchmark task, MIT
                                  -----
-                                 1,990   all-time downloads across models and benchmark
+                                 1,994   all-time downloads across models and benchmark
 ```
 
 **sante-embed-v2** is rank 1 of 441 by Borda count on MTEB(Medical, v1) with a
